@@ -1,0 +1,187 @@
+.about-container {
+    display: flex; /* Use flexbox for layout */
+    align-items: center; /* Center items vertically */
+    padding: 3rem; /* Padding around the container */
+    margin-bottom: 0px; /* Adjust this value */
+  }
+  
+  .about-text {
+    font-family: Comic sans ms;
+    font-size: 1.2rem;
+    flex: 1; /* Allow text to take up one part of the space */
+    padding-right: 3rem; /* Space between text and image */
+  }
+  .about-text h2 {
+    color: rgb(255,69,0);
+  }
+  .about-text p {
+   color: rgb(105,105,105);
+  }
+
+  
+  .about-image {
+    flex: 1; /* Allow image to take up one part of the space */
+  }
+  
+  .about-image img {
+    width: 100%; /* Responsive image */
+    height: 100%; /* Maintain aspect ratio */
+    padding-right: 5rem;
+  }
+.image-container{
+    position: relative; /* Make this container relative for absolute positioning of the overlay */
+    width: 500px; /* Set a width for the images */
+    height: 400px; /* Set a height for the images */
+    padding: 3rem;
+  }
+  .overlay-image {
+    position: absolute; /* Positioning the overlay absolutely */
+    top: 30%; /* Adjust as needed */
+    left: 50%; /* Adjust as needed */
+    width: 100px; /* Width of the overlay image */
+    height: auto; /* Maintain aspect ratio */
+    max-width: 300px;
+    max-height: 230px;
+  }
+  .about-container1 {
+    display: flex; /* Use flexbox for layout */
+    align-items: center; /* Center items vertically */
+    padding: 3rem; /* Padding around the container */
+    margin-bottom: 0px; /* Adjust this value */
+  }
+  .about-text1 {
+    font-family: Comic sans ms;
+    font-size: 1.2rem;
+    flex: 1; /* Allow text to take up one part of the space */
+    padding-right: 2rem; /* Space between text and image */
+  }
+  .about-text1 h2 {
+    color: rgb(255,69,0);
+  }
+  .about-text1 p {
+    color: rgb(105,105,105);
+   }
+  .about-image1 {
+    flex: 1; /* Allow image to take up one part of the space */
+  }
+  
+  .about-image1 img {
+    width: 100%; /* Responsive image */
+    max-width: 500px;
+    max-height: 500px;
+    margin-left: 50px;
+    height: 100%; /* Maintain aspect ratio */
+    padding-right: 5rem;
+  }
+  .about-container2 {
+    display: flex; /* Use flexbox for layout */
+    align-items: center; /* Center items vertically */
+    padding: 3rem; /* Padding around the container */
+  }
+  .about-text2 {
+    font-family: Comic sans ms;
+    font-size: 1.2rem;
+    flex: 1; /* Allow text to take up one part of the space */
+    padding-right: 1rem; /* Space between text and image */
+    margin-left: 20px;
+  }
+  .about-text2 h2 {
+    color: rgb(255,69,0);
+  }
+  .about-text2 p {
+    color: rgb(105,105,105);
+   }
+  .about-image2 {
+    flex: 1; /* Allow image to take up one part of the space */
+  }
+  
+  .about-image2 img {
+    width: 100%; /* Responsive image */
+    max-width: 500px;
+    max-height: 500px;
+    margin-left: 90px;
+    height: 100%; /* Maintain aspect ratio */
+    padding-right: 5rem;
+  }
+
+  .heading {
+    font-family:  Comic sans ms;
+    color: rgb(4, 4, 4);
+    text-align: center;
+    font-size: 2rem;
+    margin-top: 80px;
+  }
+  .about-container3 {
+    display: flex;
+    justify-content: space-around; /* Space out the boxes */
+    padding: 70px;
+    background-color: #f0f0f0; /* Light background color */
+  }
+  
+  .about-box {
+    flex: 1; /* Each box will take equal space */
+    margin: 10px; /* Space between boxes */
+    padding: 30px;
+    margin-top: 20px;
+    background-color: #fff; /* White background for the boxes */
+    border: 2px solid #f8f6f6; /* Light gray border */
+    border-radius: 7px; /* Rounded corners */
+    text-align: center; /* Center text */
+  }
+  .about-box h1 {
+    margin-top: 30px;
+    font-family: Comic sans ms;
+    font-size: 1.8rem;
+  }
+  .about-box p {
+    font-family: Comic sans ms;
+    color: rgb(105,105,105);
+
+  }
+  .logo1{
+    margin-right: auto;
+    margin-left:35%;
+    margin-top: 20px;
+    display: block;
+  }
+  .heading1 {
+    font-family: Comic sans ms;
+    text-align: center;
+    font-size: 2rem;
+    color:rgb(255,69,0);
+  }
+  .image-container4{
+    position: relative; /* Make this container relative for absolute positioning of the overlay */
+    width: 600px; /* Set a width for the images */
+    height: 400px; /* Set a height for the images */
+    padding: 10rem;
+    right: 6%;
+    margin-bottom: 200px;
+  }
+  .aboutt{
+    width: 600px; /* Width of the overlay image */
+    height: auto; /* Maintain aspect ratio */
+    max-width: 800px;
+    max-height: 800px;
+    border: 2px solid #fff; /* Light gray border */
+    border-radius: 7px;
+  }
+  .overlay-image4 {
+    position: absolute; /* Positioning the overlay absolutely */
+    top: 30%; /* Adjust as needed */
+    left: 76%; /* Adjust as needed */
+    width: 100px; /* Width of the overlay image */
+    height: auto; /* Maintain aspect ratio */
+    max-width: 600px;
+    max-height: 500px;
+    border: 2px solid #f8f6f6; /* Light gray border */
+    border-radius: 7px;
+  }
+  .about-image4 img{
+    width: 100%; /* Responsive image */
+    height: 100%; /* Maintain aspect ratio */
+    padding-right: 5rem;
+    margin-left: 100px;
+  }
+  
+  

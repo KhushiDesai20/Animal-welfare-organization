@@ -1,0 +1,410 @@
+.help-text {
+    font-family: Comic sans ms;
+    text-align: center;
+    flex: 1; /* Allow text to take up one part of the space */
+    padding-right: 3rem; /* Space between text and image */
+  }
+  .help-text h2 {
+    color: rgb(255,69,0);
+    margin-top: 100px;
+    font-size: 2rem;
+  }
+  .help-text p {
+   color: rgb(105,105,105);
+   padding-left: 150px; /* Padding on the left */
+   padding-right: 150px; /* Padding on the right */
+   padding-top: 10px; /* Optional: Padding on the top */
+   padding-bottom: 10px;
+   font-size: 1.2rem;
+  }
+  .help-text1 {
+    font-family: Comic sans ms;
+    text-align: center;
+    flex: 1; /* Allow text to take up one part of the space */
+    padding-right: 3rem; /* Space between text and image */
+  }
+  .help-text1 h2 {
+    color: rgb(255,69,0);
+    margin-top: 100px;
+    font-size: 2rem;
+  }
+  .help-container {
+    display: flex; /* Use flexbox for layout */
+    align-items: center; /* Center items vertically */
+    padding: 2rem; /* Padding around the container */
+    margin-bottom: 0px; /* Adjust this value */
+  }
+  .help-list{
+    font-family: Comic sans ms;
+    padding-left: 40px;
+    padding-right: 40px;
+    margin-right: 30px;
+    font-size: 1.2rem;
+    color: rgb(105,105,105);
+    list-style-type: none; /* Remove default bullets */
+    padding-left: 0
+  }
+  .help-list li {
+    position: relative; /* Set position to relative */
+    padding-left: 20px; /* Space for custom bullet */
+    margin-bottom: 10px; /* Space between items */
+  }
+  .help-list li::before {
+    content: ''; 
+    position: absolute; 
+    left: 0; 
+    top: 50%; 
+    transform: translateY(-50%); 
+    width: 8px; 
+    height: 8px; 
+    background-color: rgb(255,69,0); 
+    border-radius: 50%; 
+  }
+  .sponsor-img{
+    position: relative; 
+    width: 100%; 
+    height: 100%; 
+    padding-right: 3rem;
+    margin-left: 0px;
+    right: 10%;
+    border: 2px solid #f8f6f6; 
+    border-radius: 7px;
+  }
+  .headingg {
+    color: rgb(255,69,0);
+    margin-top: 100px;
+    font-family: Comic sans ms;
+    font-size: 1.9rem;
+    text-align: center;
+  }
+  .parent-container {
+    display: flex; /* Flex container for side-by-side layout */
+    flex-wrap: wrap;
+    justify-content: center; /* Center the containers */
+    gap: 200px; /* Space between the containers */
+    margin: 0;
+  }
+  .help-container1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    max-width: 500px;
+    margin: auto;
+  }
+ 
+  .a1-image {
+    max-width: 600px;
+    height: auto;
+    margin-left: 40%;
+    border-radius: 8px;
+  }
+  
+  .heading1 {
+    margin: 15px 250px;
+    font-size: 1.7rem;
+    text-align: center;
+    margin-right: 100px;
+    color: #040404;
+  }
+  
+  .btn1 {
+    padding: 16px 40px;
+    font-size: 18px;
+    color: #fff;
+    position: absolute;
+    top: 300%;
+    left: 20%; 
+    background-color: rgb(255,69,0);
+    border: none;
+    margin-top: 300px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .btn1:hover {
+    background-color: #040404;
+  } 
+  
+  .a2-image {
+    max-width: 600px;
+    height: auto;
+    border-radius: 8px;
+    bottom: 40%;
+    margin-right: 30%;
+  }
+  
+  .heading2 {
+    margin: 15px 0;
+    font-size: 1.7rem;
+    text-align: center;
+    margin-right: 100px;
+    font-family: Comic sans ms;
+  }
+  
+  .btn2 {
+    padding: 16px 40px;
+    font-size: 18px;
+    color: #fff;
+    position: absolute;
+    top: 300%;
+    left: 68%;  
+    background-color: rgb(255,69,0);
+    border: none;
+    margin-top: 300px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .btn2:hover {
+    background-color: #050505;
+  }
+  .a3-image {
+    max-width: 600px;
+    height: auto;
+    margin-left: 40%;
+    border-radius: 8px;
+  }
+  
+  .heading3 {
+    margin: 15px 250px;
+    font-size: 1.7rem;
+    text-align: center;
+    margin-right: 100px;
+    font-family: Comic sans ms;
+  }
+  
+  .btn3 {
+    padding: 16px 40px;
+    font-size: 18px;
+    color: #fff;
+    position: absolute;
+    top: 412%;
+    left: 20%;  
+    background-color: rgb(255,69,0);
+    border: none;
+    margin-top: 300px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .btn3:hover {
+    background-color: #040404;
+  } 
+  
+  .a4-image {
+    max-width: 600px;
+    height: auto;
+    border-radius: 8px;
+    bottom: 40%;
+    margin-right: 30%;
+  }
+  
+  .heading4 {
+    margin: 15px 0px;
+    font-size: 1.7rem;
+    text-align: center;
+    margin-right: 100px;
+    font-family: Comic sans ms;
+  }
+  
+  .btn4 {
+    padding: 16px 40px;
+    font-size: 18px;
+    color: #fff;
+    position: absolute;
+    top: 412%;
+    left: 68%; 
+    background-color: rgb(255,69,0);
+    border: none;
+    margin-top: 300px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .btn4:hover {
+    background-color: #050505;
+  }
+  
+  .a5-image {
+    max-width: 600px;
+    height: auto;
+    margin-left: 40%;
+    border-radius: 8px;
+  }
+  
+  .heading5 {
+    margin: 15px 250px;
+    font-size: 1.7rem;
+    text-align: center;
+    margin-right: 100px;
+    font-family: Comic sans ms;
+  }
+  
+  .btn5 {
+    padding: 16px 40px;
+    font-size: 18px;
+    color: #fff;
+    position: absolute;
+    top: 524%;
+    left: 20%; 
+    background-color: rgb(255,69,0);
+    border: none;
+    margin-top: 300px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .btn5:hover {
+    background-color: #040404;
+  } 
+  
+  .a6-image {
+    max-width: 600px;
+    height: auto;
+    border-radius: 8px;
+    bottom: 40%;
+    margin-right: 30%;
+  }
+  
+  .heading6 {
+    margin: 15px 0px;
+    font-size: 1.7rem;
+    text-align: center;
+    margin-right: 100px;
+    font-family: Comic sans ms;
+  }
+  
+  .btn6 {
+    padding: 16px 40px;
+    font-size: 18px;
+    color: #fff;
+    position: absolute;
+    top: 524%;
+    left: 68%;  
+    background-color: rgb(255,69,0);
+    border: none;
+    margin-top: 300px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .btn6:hover {
+    background-color: #050505;
+  }
+  .a7-image {
+    max-width: 600px;
+    height: auto;
+    margin-left: 40%;
+    border-radius: 8px;
+    
+  }
+  
+  .heading7 {
+    margin: 15px 250px;
+    font-size: 1.7rem;
+    text-align: center;
+    margin-right: 100px;
+    font-family: Comic sans ms;
+  }
+  
+  .btn7 {
+    padding: 16px 40px;
+    font-size: 18px;
+    color: #fff;
+    position: absolute;
+    top: 636%;
+    left: 20%; 
+    background-color: rgb(255,69,0);
+    border: none;
+    margin-top: 300px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .btn7:hover {
+    background-color: #040404;
+  } 
+  
+  .a8-image {
+    max-width: 600px;
+    height: auto;
+    border-radius: 8px;
+    bottom: 40%;
+    margin-right: 30%;
+  }
+  
+  .heading8 {
+    margin: 15px 0px;
+    font-size: 1.7rem;
+    text-align: center;
+    margin-right: 100px;
+    font-family: Comic sans ms;
+  }
+  
+  .btn8 {
+    padding: 16px 40px;
+    font-size: 18px;
+    color: #fff;
+    position: absolute;
+    top: 636%;
+    left: 68%;  
+    margin-bottom: 100px;
+    background-color: rgb(255,69,0);
+    border: none;
+    margin-top: 300px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .btn8:hover {
+    background-color: #050505;
+  }
+
+  .help-container2 {
+    display: flex; /* Use flexbox for layout */
+    align-items: center; /* Center items vertically */
+    padding: 3rem; /* Padding around the container */
+    margin-bottom: 0px; /* Adjust this value */
+  }
+  .helpimg{
+    width: 100%; /* Responsive image */
+    max-width: 500px;
+    max-height: 600px;
+    margin-left: 70px;
+    height: 100%; /* Maintain aspect ratio */
+    padding-right: 2rem;
+    border-radius: 8px;
+
+  }
+  .help-text2{
+    font-family: Comic sans ms;
+    font-size: 1.1rem;
+    flex: 1; /* Allow text to take up one part of the space */
+    padding-right: 2rem; /* Space between text and image */
+  }
+  .help-text2 p{
+    color: rgb(105,105,105);
+  }
+  .headding h1{
+    font-family: Comic sans ms;
+    font-size: 2.1rem;
+    color: rgb(255,69,0);
+    margin-left: 130px;
+  }
+  .headding p{
+    font-family: Comic sans ms;
+    font-size: 1.2rem;
+    color: rgb(105,105,105);
+    margin-left: 130px;
+  }
+  
+  

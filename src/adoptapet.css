@@ -1,0 +1,316 @@
+.adopt-img{
+    width: 100%;     /* Makes the image responsive */
+    max-width: 1600px; /* Maximum width of the image */
+    height: 450px;    /* Maintains aspect ratio */
+    display: block;  /* Removes bottom margin/whitespace */
+    margin: 0 auto;
+}
+.adopt-text h2{
+    font-family: Comic sans ms;
+    color: rgb(255,69,0);
+    text-align: center;
+    font-size: 2rem;
+    margin-top: 90px;
+}
+.adopt-text p{
+    font-family: Comic sans ms;
+    color: black;
+    font-size: 1.1rem;
+    text-align: center;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+.parent-container {
+    display: flex; /* Flex container for side-by-side layout */
+    flex-wrap: wrap;
+    justify-content: center; /* Center the containers */
+    gap: 200px; /* Space between the containers */
+    margin: 0;
+    margin-top: 100px;
+  }
+
+  .adopt-container1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    max-width: 500px;
+    margin: auto;
+  }
+ 
+  .b1-image {
+    max-width: 600px;
+    height: auto;
+    margin-left: 40%;
+    border-radius: 8px;
+  }
+  
+  .heading1 {
+    margin: 15px 250px;
+    font-size: 1.7rem;
+    text-align: center;
+    margin-right: 100px;
+    color: #040404;
+  }
+  
+  .b1 {
+    padding: 16px 40px;
+    font-size: 18px;
+    color: #fff;
+    position: absolute;
+    top: 175%;
+    left: 21%; 
+    background-color: rgb(255,69,0);
+    border: none;
+    margin-top: 300px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .b1:hover {
+    background-color: #040404;
+  } 
+  
+  .b2-image {
+    max-width: 600px;
+    height: auto;
+    border-radius: 8px;
+    bottom: 40%;
+    margin-right: 30%;
+  }
+  
+  .heading2 {
+    margin: 15px 0;
+    font-size: 1.7rem;
+    text-align: center;
+    margin-right: 100px;
+    font-family: Comic sans ms;
+  }
+  
+  .b2 {
+    padding: 16px 40px;
+    font-size: 18px;
+    color: #fff;
+    position: absolute;
+    top: 175%;
+    left: 68%;  
+    background-color: rgb(255,69,0);
+    border: none;
+    margin-top: 300px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .b2:hover {
+    background-color: #050505;
+  }
+  .b3-image {
+    max-width: 600px;
+    height: auto;
+    margin-left: 40%;
+    border-radius: 8px;
+  }
+  
+  .heading3 {
+    margin: 15px 250px;
+    font-size: 1.7rem;
+    text-align: center;
+    margin-right: 100px;
+    font-family: Comic sans ms;
+  }
+  
+  .b3 {
+    padding: 16px 40px;
+    font-size: 18px;
+    color: #fff;
+    position: absolute;
+    top: 284%;
+    left: 20%;  
+    background-color: rgb(255,69,0);
+    border: none;
+    margin-top: 300px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .b3:hover {
+    background-color: #040404;
+  } 
+  
+  .b4-image {
+    max-width: 600px;
+    height: auto;
+    border-radius: 8px;
+    bottom: 40%;
+    margin-right: 30%;
+  }
+  
+  .heading4 {
+    margin: 15px 0px;
+    font-size: 1.7rem;
+    text-align: center;
+    margin-right: 100px;
+    font-family: Comic sans ms;
+  }
+  
+  .b4 {
+    padding: 16px 40px;
+    font-size: 18px;
+    color: #fff;
+    position: absolute;
+    top: 284%;
+    left: 68%; 
+    background-color: rgb(255,69,0);
+    border: none;
+    margin-top: 300px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .b4:hover {
+    background-color: #050505;
+  }
+  
+  .b5-image {
+    max-width: 600px;
+    height: auto;
+    margin-left: 40%;
+    border-radius: 8px;
+  }
+  
+  .heading5 {
+    margin: 15px 250px;
+    font-size: 1.7rem;
+    text-align: center;
+    margin-right: 100px;
+    font-family: Comic sans ms;
+  }
+  
+  .b5 {
+    padding: 16px 40px;
+    font-size: 18px;
+    color: #fff;
+    position: absolute;
+    top: 392%;
+    left: 21%; 
+    background-color: rgb(255,69,0);
+    border: none;
+    margin-top: 300px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .b5:hover {
+    background-color: #040404;
+  } 
+  
+  .b6-image {
+    max-width: 600px;
+    height: auto;
+    border-radius: 8px;
+    bottom: 40%;
+    margin-right: 30%;
+  }
+  
+  .heading6 {
+    margin: 15px 0px;
+    font-size: 1.7rem;
+    text-align: center;
+    margin-right: 100px;
+    font-family: Comic sans ms;
+  }
+  
+  .b6 {
+    padding: 16px 40px;
+    font-size: 18px;
+    color: #fff;
+    position: absolute;
+    top: 392%;
+    left: 68%;  
+    background-color: rgb(255,69,0);
+    border: none;
+    margin-top: 300px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .b6:hover {
+    background-color: #050505;
+  }
+  .b7-image {
+    max-width: 600px;
+    height: auto;
+    margin-left: 40%;
+    border-radius: 8px;
+    
+  }
+  
+  .heading7 {
+    margin: 15px 250px;
+    font-size: 1.7rem;
+    text-align: center;
+    margin-right: 100px;
+    font-family: Comic sans ms;
+  }
+  
+  .b7 {
+    padding: 16px 40px;
+    font-size: 18px;
+    color: #fff;
+    position: absolute;
+    top: 502%;
+    left: 20%; 
+    background-color: rgb(255,69,0);
+    border: none;
+    margin-top: 300px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .b7:hover {
+    background-color: #040404;
+  } 
+  
+  .b8-image {
+    max-width: 600px;
+    height: auto;
+    border-radius: 8px;
+    bottom: 40%;
+    margin-right: 30%;
+  }
+  
+  .heading8 {
+    margin: 15px 0px;
+    font-size: 1.7rem;
+    text-align: center;
+    margin-right: 100px;
+    font-family: Comic sans ms;
+  }
+  
+  .b8 {
+    padding: 16px 40px;
+    font-size: 18px;
+    color: #fff;
+    position: absolute;
+    top: 502%;
+    left: 68%;  
+    margin-bottom: 100px;
+    background-color: rgb(255,69,0);
+    border: none;
+    margin-top: 300px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .b8:hover {
+    background-color: #050505;
+  }

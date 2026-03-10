@@ -1,0 +1,77 @@
+.donation-form-container {
+  max-width: 600px;
+  height: 610px;
+  margin: auto;
+  padding: 50px;
+  border: 2px solid rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: #987654;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: px;
+  font-family: Comic sans ms;
+  color: rgb(253, 252, 252);
+  font-size: 2rem;
+
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-family: Comic sans ms;
+  color: rgb(253, 252, 252);
+  font-size: 1rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+input:focus, textarea:focus {
+  border-color: #987654;
+  outline: none;
+}
+
+.radio-group {
+    display: flex;
+    flex-direction: column;
+  }
+
+input[type="radio"] {
+  margin-right: 10px;
+}
+.buttonn{
+    position: absolute;
+    top: 122%;
+    left: 45%; 
+    padding: 12px 40px;
+    font-size: 18px;
+    font-family: comic sans ms;
+    color: rgb(253, 252, 252);
+    border: 2px solid;
+    background-color: #987654;
+}
+.buttonn:hover {
+    background-color: #040404;
+  }
+.thank-you-message {
+  text-align: center;
+  margin-top: 10px;
+  font-family: Comic sans ms;
+  color: rgb(253, 252, 252);
+  font-size: 1.2rem;
+}

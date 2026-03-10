@@ -1,0 +1,226 @@
+.whatwedoo{
+  width: 100%;     /* Makes the image responsive */
+    max-width: 1600px; /* Maximum width of the image */
+    height: 450px;    /* Maintains aspect ratio */
+    display: block;  /* Removes bottom margin/whitespace */
+    margin: 0 auto;
+}
+
+.heading {
+    font-family:  Comic sans ms;
+    color: rgb(4, 4, 4);
+    text-align: center;
+    font-size: 2rem;
+    margin-top: 80px;
+  }
+  .container1 {
+    display: flex;
+    justify-content: space-around; /* Space out the boxes */
+    background-color: #f0f0f0; /* Light background color */
+  }
+  
+  .box {
+    flex: 1; /* Each box will take equal space */
+    margin: 5px; /* Space between boxes */
+    padding: 30px;
+    margin-top: 20px;
+    max-width: 900px;
+    margin-bottom: 100px;
+    background-color: #fff; /* White background for the boxes */
+    border: 2px solid #f8f6f6; /* Light gray border */
+    border-radius: 7px; /* Rounded corners */
+    text-align: center; /* Center text */
+  }
+  
+  .box p {
+    font-family: Comic sans ms;
+    color: rgb(105,105,105);
+  }
+  
+  .l1{
+    margin-right: auto;
+    margin-left:35%;
+    margin-top: 20px;
+    display: block;
+  }
+
+ .container1 img{
+    height: 50%;
+    width: 97%;
+    margin-left: 7px;
+    border-radius: 10px;
+}
+.call-img{
+    height: 45%;
+    width: 70%;
+    margin-top: 50px;
+    border-radius: 20px;
+    border-radius: 10px; /* Optional: Rounded corners */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); /* Shadow effect */
+    transition: transform 0.3s; /* Smooth hover effect */
+    margin-left: 200px;
+}
+.overlay-text1{
+  position: absolute;
+  top: 249%;
+  left: 5%;
+  font-family: Comic sans ms;
+  transform: translate(-50%, -50%); /* Adjust position to truly center */
+  color: white; /* Text color */
+  font-size: 2rem; /* Font size */
+  font-family: Comic sans ms;
+  color: rgb(255,69,0);
+  font-weight: bolder;
+  margin-left: 800px;
+  margin-bottom: 40px;
+}
+.overlay-button1{
+  position: absolute;
+  top: 249%;
+  left: 75%;
+  transform: translate(-50%, -50%); /* Center the button */
+  padding: 15px 32px;
+  font-size: 16px;
+  color: white;
+  background-color: rgb(255,69,0); /* Semi-transparent background */
+  border: 3px solid;
+  border-color: rgb(254, 253, 252);
+  border-radius: 50px;
+  cursor: pointer;
+  z-index: 10;
+}
+.overlay-button1:hover {
+  background-color: rgba(13, 13, 13, 0.9); /* Darken on hover */
+}
+.container11 {
+  display: flex; /* Use flexbox for layout */
+  align-items: center; /* Center items vertically */
+  padding: 3rem; /* Padding around the container */
+  margin-top: 100px;
+}
+.text11 {
+  font-family: Comic sans ms;
+  font-size: 1.2rem;
+  flex: 1; /* Allow text to take up one part of the space */
+  padding-left: 20px;
+}
+.text11 h2 {
+  color: rgb(255,69,0);
+  text-align: left;
+}
+.text11 p {
+  color: rgb(2, 2, 2);
+  margin-left: 0px;
+  padding-right: 30px;
+
+ }
+.image11 {
+  flex: 1; /* Allow image to take up one part of the space */
+}
+
+.image11 img {
+  width: 100%; /* Responsive image */
+  max-width: 550px;
+  max-height: 550px;
+  margin-left: 50px;
+  height: 100%; /* Maintain aspect ratio */
+  padding-right: 6rem;
+}
+
+
+
+.name {
+  color: rgb(255,69,0);
+}
+
+.form {
+  display: flex;
+  max-height: 500px;
+  background: white;
+  padding: 20px;
+  margin-left: 0px;
+  margin-top: 2400px;
+  border-radius: 5px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.textarea {
+  width: 700px;
+  margin-top: 100px;
+  max-height: 600px;
+  border: 8px solid #020202;
+  border-radius: 5px;
+  padding: 10px;
+  margin-bottom: 10px;
+  resize: none;
+}
+
+label{
+  font-size: 1.5rem;
+  margin-top: 10px;
+  color: rgb(255,69,0);
+}
+select {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 10px;   /* Add padding for a larger clickable area */
+  height: 50px; 
+  max-width: 100px;
+  font-family: Comic sans ms; 
+  font-size: 1.2rem;
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+select:focus {
+  border-color: rgb(255,69,0); /* Change border color on focus */
+  outline: none;
+}
+.btn11 {
+  background-color: black;
+  color: white;
+  top:  418%;
+  font-size: 1rem;
+  left: 45%;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn11:hover {
+  background-color: rgb(255,69,0);
+}
+.para1{
+  font-family: Comic sans ms;
+  font-size: 1.2rem;
+  text-align: center;
+}
+.heading3 {
+  margin-top: 130px;
+  color: rgb(255,69,0);
+  font-family: Comic sans ms;
+  font-size: 2rem;
+  margin-left: 80px;
+  text-align: center;
+}
+
+.review {
+  background: white;
+  padding: 10px;
+  text-align: center;
+  border-radius: 5px;
+  margin: 10px 0;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+}
+
+.view{
+  font-family: Comic sans ms;
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+.review strong {
+  display: block;
+  font-family: Comic sans ms;
+  margin-bottom: 5px;
+}

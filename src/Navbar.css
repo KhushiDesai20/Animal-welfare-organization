@@ -1,0 +1,60 @@
+/* src/components/Navbar.css */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 1.5rem;
+    background-color: #fefeff;
+    color: white;
+    margin-right: 180px;
+    position: relative;
+    margin-bottom: 0px;
+  }
+
+.navbar-menu {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+  }
+  
+.navbar-item {
+    margin-left: 1rem;
+    margin-top: 7px;
+  }
+  
+.navbar-item a {
+    color: rgb(184, 115, 51);
+    text-decoration: none;
+    font: 25px ink free;
+    padding: 8px;
+  }
+  
+.navbar-item a:hover {
+    text-decoration: underline;
+  }
+  
+.navbar-brand {
+    font: 35px ink free;
+    color: rgb(184, 115, 51);
+    font-weight: bold;
+    text-align: left;
+    margin-right: 100px;
+    margin-top: 6px;
+  }
+  
+button {
+        position: absolute;
+        top: 26%;
+        left: 99%; 
+        padding: 10px 20px;
+        font-size: 15px;
+        font-family: comic sans ms;
+        color: rgb(184, 115, 51);
+        background-color: white; /* Semi-transparent background */
+        border: 2px solid;
+        border-color: rgb(184, 115, 51);
+        border-radius: 50px;
+        cursor: pointer;
+      }
+
+  
